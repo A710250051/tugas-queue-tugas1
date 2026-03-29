@@ -11,7 +11,7 @@ class EmergencyQueue:
         if not self.is_empty():
             return heapq.heappop(self.queue)[1]
         else:
-            return "Antrian kosong"
+            return "Antrian kosong!"
         
     def display_queue(self):
         sorted_queue = sorted(self.queue)
